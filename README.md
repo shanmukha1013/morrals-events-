@@ -1,0 +1,57 @@
+# Morrals Events website
+
+A static site with no framework and no build step. Open `index.html` in a browser, or upload the folder to any static host. It is deployed on Vercel: every push to `main` publishes the site.
+
+```
+index.html                  the whole page
+assets/css/styles.css       styles (mobile first)
+assets/js/main.js           menu, gallery layout and filters, photo viewer, WhatsApp form
+assets/img/work/            web-optimised portfolio photos (WebP, 3 sizes each)
+assets/img/og-image.jpg     preview image for links shared on WhatsApp or social media
+assets/icons/               favicons
+mephotos/                   original photos, kept locally and not in this repository
+tools/optimize_images.py    rebuilds assets/img from mephotos
+```
+
+To preview locally with a server, run `python -m http.server` in this folder and open http://localhost:8000.
+
+## Contact details
+
+- WhatsApp: every WhatsApp button links to `https://wa.me/919381351796`.
+- Phone: every number links to `tel:+919381351796`.
+- If the number changes, search and replace `919381351796`, `93813 51796` and `93813-51796` in `index.html`, and `WA_NUMBER` in `assets/js/main.js`.
+- The number is shown in the header, the hero, the contact card, the footer and the fixed Call / WhatsApp bar on phones and tablets.
+
+The enquiry form does not send anything to a server. It checks the required fields, builds the message and opens WhatsApp with the message ready to send.
+
+## Adding photos
+
+1. Put the new photo in `mephotos/`.
+2. Add a line to `PHOTOS` in `tools/optimize_images.py`, then run `python tools/optimize_images.py` (needs Pillow: `pip install pillow`).
+3. In `index.html`, copy an existing `<li class="g-item">` in the gallery and update:
+   - the image file names
+   - `width` and `height`
+   - `alt`, `data-title` and `data-tag`
+   - `data-cat`: one of `pastel`, `jungle`, `adventure`, `sea`, `littleones`
+   - `data-shape`: `w` for wide panoramas, `t` for tall phone photos, `f` for square-ish photos
+
+   The gallery arranges itself automatically, without gaps, for any mix of shapes.
+4. Update the photo counts on the filter buttons.
+
+## Photos left out on purpose
+
+These files in the local `mephotos/` folder are not on the site:
+
+| File | Reason |
+| --- | --- |
+| `3.10.35 PM (2)`, `3.10.39 PM (1)` | exact duplicates of other photos |
+| `3.12.09 PM`, `3.12.09 PM (1)`, `3.12.10 PM (1)`, `3.12.10 PM (2)` | carry another studio's watermark and phone number |
+| `3.12.12 PM` | carries another studio's watermark |
+| `3.12.13 PM (1)` | carries a third-party Instagram tag |
+
+If any of these are Morrals Events' own work, use clean copies without the watermark and add them as described above.
+
+## Before going live
+
+- Once the site has a domain, change `og:image` in `index.html` to a full URL (`https://your-domain/assets/img/og-image.jpg`) and add `<meta property="og:url">` and `<link rel="canonical">`. Link previews on WhatsApp need the full URL.
+- The Services section lists only what the portfolio photos show: first birthdays, themed kids' parties, home setups, and outdoor and venue styling. If Morrals Events also does weddings, engagements or other events, add them, ideally with photos.

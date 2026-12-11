@@ -1,0 +1,5 @@
+# Only the website itself is deployed.
+mephotos/
+tools/
+README.md
+.gitignore

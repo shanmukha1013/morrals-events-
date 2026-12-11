@@ -1,0 +1,12 @@
+# Original photos stay on the owner's computer. The site uses the optimised
+# copies in assets/img, made by tools/optimize_images.py.
+mephotos/
+
+# Vercel CLI link data
+.vercel/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
