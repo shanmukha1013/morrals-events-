@@ -10,3 +10,6 @@ mephotos/
 Thumbs.db
 desktop.ini
 *.tmp
+
+.vercel
+.env*

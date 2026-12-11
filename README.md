@@ -51,7 +51,7 @@ These files in the local `mephotos/` folder are not on the site:
 
 If any of these are Morrals Events' own work, use clean copies without the watermark and add them as described above.
 
-## Before going live
+## Going live
 
-- Once the site has a domain, change `og:image` in `index.html` to a full URL (`https://your-domain/assets/img/og-image.jpg`) and add `<meta property="og:url">` and `<link rel="canonical">`. Link previews on WhatsApp need the full URL.
+- The site is live at https://morrals-events.vercel.app. If it moves to its own domain, update the canonical link, `og:url`, `og:image` and the `url`/`image` in the structured data in `index.html` (link previews on WhatsApp need the full URL), and add the domain in the Vercel project settings.
 - The Services section lists only what the portfolio photos show: first birthdays, themed kids' parties, home setups, and outdoor and venue styling. If Morrals Events also does weddings, engagements or other events, add them, ideally with photos.

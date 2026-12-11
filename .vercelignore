@@ -3,3 +3,5 @@ mephotos/
 tools/
 README.md
 .gitignore
+.env*
+.vercel/
