@@ -53,5 +53,5 @@ If any of these are Yashwika Events' own work, use clean copies without the wate
 
 ## Going live
 
-- The site is live at https://morrals-events.vercel.app. If it moves to its own domain, update the canonical link, `og:url`, `og:image` and the `url`/`image` in the structured data in `index.html` (link previews on WhatsApp need the full URL), and add the domain in the Vercel project settings.
+- The site is live at https://yashwika-events.vercel.app. If it moves to its own domain, update the canonical link, `og:url`, `og:image` and the `url`/`image` in the structured data in `index.html` (link previews on WhatsApp need the full URL), and add the domain in the Vercel project settings.
 - The Services section lists only what the portfolio photos show: first birthdays, themed kids' parties, home setups, and outdoor and venue styling. If Yashwika Events also does weddings, engagements or other events, add them, ideally with photos.
