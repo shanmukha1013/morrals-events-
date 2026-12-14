@@ -1,7 +1,7 @@
-/* Morrals Events — site interactions (no dependencies) */
+/* Yashwika Events — site interactions (no dependencies) */
 (function () {
   'use strict';
-  window.__morrals = true;
+  window.__yashwika = true;
 
   var WA_NUMBER = '919381351796';
   var root = document.documentElement;
@@ -508,7 +508,7 @@
       var date = f.date.value ? formatDate(f.date.value) : 'Not decided yet';
       var location = f.location.value.trim() || 'Not decided yet';
       var message = [
-        'Hello Morrals Events!',
+        'Hello Yashwika Events!',
         '',
         'I would like to enquire about event decoration.',
         '',

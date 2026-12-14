@@ -13,3 +13,6 @@ desktop.ini
 
 .vercel
 .env*
+
+# Python cache
+__pycache__/

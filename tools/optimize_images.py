@@ -1,5 +1,5 @@
 """
-Builds web-ready images for the Morrals Events website from the original
+Builds web-ready images for the Yashwika Events website from the original
 photographs in /mephotos. Originals are never modified.
 
     python tools/optimize_images.py
@@ -113,9 +113,9 @@ def build_icons():
         im = Image.new("RGB", (s, s), "#2A2622")
         d = ImageDraw.Draw(im)
         font = ImageFont.truetype(str(font_path), int(s * 0.62)) if font_path.exists() else ImageFont.load_default()
-        box = d.textbbox((0, 0), "M", font=font)
+        box = d.textbbox((0, 0), "Y", font=font)
         tw, th = box[2] - box[0], box[3] - box[1]
-        d.text(((s - tw) / 2 - box[0], (s - th) / 2 - box[1] - s * 0.02), "M", font=font, fill="#D9C29A")
+        d.text(((s - tw) / 2 - box[0], (s - th) / 2 - box[1] - s * 0.02), "Y", font=font, fill="#D9C29A")
         if size >= 180:
             y = int(s * 0.78)
             d.line((s * 0.38, y, s * 0.62, y), fill="#B8995F", width=max(2, s // 120))

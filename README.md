@@ -1,4 +1,4 @@
-# Morrals Events website
+# Yashwika Events website
 
 A static site with no framework and no build step. Open `index.html` in a browser, or upload the folder to any static host. It is deployed on Vercel: every push to `main` publishes the site.
 
@@ -49,9 +49,9 @@ These files in the local `mephotos/` folder are not on the site:
 | `3.12.12 PM` | carries another studio's watermark |
 | `3.12.13 PM (1)` | carries a third-party Instagram tag |
 
-If any of these are Morrals Events' own work, use clean copies without the watermark and add them as described above.
+If any of these are Yashwika Events' own work, use clean copies without the watermark and add them as described above.
 
 ## Going live
 
 - The site is live at https://morrals-events.vercel.app. If it moves to its own domain, update the canonical link, `og:url`, `og:image` and the `url`/`image` in the structured data in `index.html` (link previews on WhatsApp need the full URL), and add the domain in the Vercel project settings.
-- The Services section lists only what the portfolio photos show: first birthdays, themed kids' parties, home setups, and outdoor and venue styling. If Morrals Events also does weddings, engagements or other events, add them, ideally with photos.
+- The Services section lists only what the portfolio photos show: first birthdays, themed kids' parties, home setups, and outdoor and venue styling. If Yashwika Events also does weddings, engagements or other events, add them, ideally with photos.
