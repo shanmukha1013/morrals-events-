@@ -55,3 +55,11 @@ If any of these are Yashwika Events' own work, use clean copies without the wate
 
 - The site is live at https://yashwika-events.vercel.app. If it moves to its own domain, update the canonical link, `og:url`, `og:image` and the `url`/`image` in the structured data in `index.html` (link previews on WhatsApp need the full URL), and add the domain in the Vercel project settings.
 - The Services section lists only what the portfolio photos show: first birthdays, themed kids' parties, home setups, and outdoor and venue styling. If Yashwika Events also does weddings, engagements or other events, add them, ideally with photos.
+
+## Search engines
+
+- `sitemap.xml` and `robots.txt` tell search engines what to index. Update `<lastmod>` in `sitemap.xml` when the page changes.
+- The structured data in `index.html` (`WebSite` with `name` and `alternateName`) is what Google uses for the site name shown above the result.
+- Google: add the site in Google Search Console, verify it, and submit `sitemap.xml`. Bing: import the site from Google Search Console in Bing Webmaster Tools (Bing also powers Yahoo and DuckDuckGo results).
+- The `*.txt` file named after a long hex key is the IndexNow key, used to notify Bing, Yandex, Seznam and Naver when the page changes. Keep it.
+- `vercel.json` redirects the old morrals-events.vercel.app address to yashwika-events.vercel.app.
